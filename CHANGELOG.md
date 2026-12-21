@@ -1,0 +1,22 @@
+# Changelog
+
+Wszystkie istotne zmiany w tym projekcie są opisane w tym pliku.
+
+Format opiera się na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/), a projekt stosuje
+[Semantic Versioning](https://semver.org/lang/pl/).
+
+## [Unreleased]
+
+Pierwsza wersja skilla, jeszcze niewydana. Prowadzi autora przez standard skilli sowa.sh: nowy skill,
+dostosowanie istniejącego i zgłoszenie do katalogu.
+
+### Added
+
+- `SKILL.md`: trzy ścieżki, sześć faktów o katalogu, sześć twardych reguł, kroki i źródła.
+- `references/nowy-skill.md`: pytania do autora, szkielet `SKILL.md`, reguły, rozmiar i prompty.
+- `references/dostosowanie.md`: audyt w piętnastu pytaniach, raport braków i zasady poprawek.
+- `references/dziedziny.md`: wymagania według dziedziny z przykładem reguły dla każdej.
+- `references/zrodla-i-jezyk.md`: lista źródeł do potwierdzenia przez autora i kontrola języka.
+- `references/zgloszenie.md`: repozytorium, `meta.md`, synchronizacja, komunikaty testu i pull request.
+- `references/provenance.md`: rejestr decyzji, wszystkie w części *Added*.
+- `evals/prompts.md`: trzy prompty z oczekiwaną odpowiedzią.
