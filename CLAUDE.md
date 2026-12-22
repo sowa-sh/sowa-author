@@ -6,8 +6,8 @@ Guidance for an agent editing this repository.
 
 An [Agent Skill](https://agentskills.io) package: markdown only, nothing here executes. It guides an
 author through the sowa.sh skill standard: writing a new skill, adapting an existing one, and submitting
-it to the catalog. The commands in `references/` run in the author's skill folder or in their checkout of
-the catalog, `sowa-sh/sowa-sh`, never here.
+it to the catalog. The commands in `references/` run in the author's skill folder, never here. The
+author submits through the form at `https://sowa.sh/console`; the agent only drafts the answers.
 
 The skill follows the sowa.sh standard (`https://sowa.sh/docs/standards`), not the Timerise Skills
 standard. It was designed here with no earlier implementation; `references/provenance.md` lists every
@@ -27,7 +27,7 @@ decision under *Added* until a real use confirms it, and its intro states the en
   `When NOT to use`, `Hard rules`, `Sources`, and in `README.md` `What's inside`, `Requirements`,
   `Not this` and the heading containing `non-negotiables`. This file is English.
 - **Catalog facts are checked in the catalog's code before they change**: headings in
-  `lib/skills/layout.ts`, `meta.md` fields in `lib/skills/catalog.ts`, categories in
+  `lib/skills/layout.ts`, form fields in `lib/submissions/validate.ts`, form messages in `lib/i18n/pl.ts`, categories in
   `lib/skills/categories.ts`, test messages in `lib/skills/validate.ts`, mirrored files in
   `scripts/sync-skills.mjs`, the `init` template in `packages/cli/src/messages.mjs`.
 - **The standard's summary carries its date.** `dziedziny.md` and the audit table in `dostosowanie.md`

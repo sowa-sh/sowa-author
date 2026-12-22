@@ -2,16 +2,16 @@
 name: sowa-author
 description: >
   Prowadzi autora przez standard skilli katalogu sowa.sh: pomaga napisać nowy Agent Skill, dostosować
-  istniejący i zgłosić go do katalogu pull requestem. Use when: (1) użytkownik chce napisać skill do
+  istniejący i przygotować zgłoszenie do katalogu. Use when: (1) użytkownik chce napisać skill do
   katalogu sowa.sh, z dowolnej dziedziny: kod, prawo, księgowość, gry, książki, hobby, (2) istniejący
   skill ma zostać sprawdzony albo poprawiony pod standard sowa.sh, (3) gotowy skill trzeba zgłosić do
-  katalogu, (4) pull request ze zgłoszeniem nie przechodzi testu albo wrócił z uwagami, (5) użytkownik
+  katalogu, (4) zgłoszenie zostało odrzucone przez formularz albo wróciło z uwagami, (5) użytkownik
   pisze: sowa-author, standard sowa.sh, standard skilli, napisz skill, stwórz skill, dostosuj skill,
-  sprawdź skill, audyt skilla, zgłoś skill, dodaj skill do katalogu, meta.md, prompts.md, Sources,
-  Hard rules, sowa init, skills:sync, oczekiwana odpowiedź. Niesie kolejność pytań do autora, szkielet
+  sprawdź skill, audyt skilla, zgłoś skill, dodaj skill do katalogu, konsola autora, prompts.md, Sources,
+  Hard rules, sowa init, oczekiwana odpowiedź. Niesie kolejność pytań do autora, szkielet
   SKILL.md z nagłówkami, które czyta strona katalogu, wymagania według dziedziny, listę źródeł do
-  potwierdzenia przez autora, raport braków i kroki zgłoszenia z komunikatami testu. Dowolny agent;
-  zgłoszenie wymaga gita, Node.js 22, Buna i konta GitHub. Nie wyszukuje ani nie instaluje skilli (to
+  potwierdzenia przez autora, raport braków i odpowiedzi do formularza zgłoszenia. Dowolny agent;
+  formularz wysyła autor po zalogowaniu przez GitHub albo Google. Nie wyszukuje ani nie instaluje skilli (to
   robi sowa-find), nie weryfikuje źródeł za autora i nie ocenia merytorycznie porad prawnych.
 ---
 
@@ -32,8 +32,8 @@ w użyciu; szczegóły są w [provenance.md](references/provenance.md).
 | „Chcę napisać skill o…” | Zadaje pytania, tworzy `SKILL.md` i prompty zgodne ze standardem |
 | „Sprawdź, czy mój skill spełnia standard” | Robi audyt i pokazuje raport braków, niczego nie zmienia |
 | „Dostosuj ten skill do sowa.sh” | Robi audyt, a po zgodzie autora wprowadza poprawki |
-| „Zgłoś skill do katalogu” | Przygotowuje `meta.md`, uruchamia synchronizację i test, otwiera pull request po zgodzie |
-| Test katalogu odrzucił zgłoszenie | Tłumaczy komunikat i wskazuje poprawkę |
+| „Zgłoś skill do katalogu” | Przygotowuje odpowiedzi do formularza; wysyła je autor |
+| Formularz odrzucił zgłoszenie albo wróciło z uwagami | Tłumaczy komunikat i wskazuje poprawkę |
 
 ## When NOT to use
 
@@ -61,25 +61,24 @@ lista źródeł do potwierdzenia przez autora, kontrola języka           (zrodl
       |
 lista kontrolna standardu: wszystko „tak”?  --(nie)--> wróć do braków
       |
-zgłoszenie: repozytorium, meta.md, sync, test, pull request za zgodą  (zgloszenie.md)
+zgłoszenie: repozytorium, odpowiedzi do formularza, wysyła autor      (zgloszenie.md)
 ```
 
-Skill czyta pliki skilla autora i stronę standardu. Zapisuje tylko w folderze skilla autora, a przy
-zgłoszeniu w kopii repozytorium katalogu. Z siecią łączy się wyłącznie po standard (`sowa.sh`) i przy
-zgłoszeniu (GitHub).
+Skill czyta pliki skilla autora i stronę standardu. Zapisuje tylko w folderze skilla autora.
+Z siecią łączy się wyłącznie po standard (`sowa.sh`) i przy publikacji repozytorium (GitHub).
 
 ## Critical facts
 
 1. **Strona katalogu czyta sekcje po angielskich nagłówkach.** `When to use`, `When NOT to use`,
    `Hard rules` albo `Rules` oraz `Sources` muszą brzmieć dokładnie tak, także w skillu po polsku.
-2. **Skill ma stronę dopiero wtedy, gdy katalog ma `meta.md` i zsynchronizowany `SKILL.md`.** Sam plik
-   `meta.md` niczego nie pokazuje.
+2. **Skill ma stronę dopiero wtedy, gdy katalog ma jego opis i zsynchronizowany `SKILL.md`.** Od
+   przyjęcia zgłoszenia do powstania strony mija zwykle do doby.
 3. **Synchronizacja kopiuje tylko część plików.** Są to `SKILL.md`, `README.md`, `CHANGELOG.md`,
    `references/provenance.md` i folder `evals/`. Instalator pobiera cały folder skilla.
 4. **Test katalogu sprawdza formę, nie treść.** Odrzuca skill bez opisu, bez dwóch promptów albo z nieznaną
-   kategorią. Źródła, granice, bezpieczeństwo i język czyta człowiek w pull requeście.
-5. **Bez pola `platform` strona pokaże Next.js.** Skill, który nie buduje modułu aplikacji, podaje
-   `kind: tool` i własną platformę.
+   kategorią. Źródła, granice, bezpieczeństwo i język czyta człowiek.
+5. **Skill, który nie buduje modułu aplikacji, to „Narzędzie lub procedura”.** W formularzu podaje też, na
+   czym działa. Moduł bez tej odpowiedzi strona opisze jako Next.js.
 6. **Katalog ostrzega, gdy `SKILL.md` przekracza 8192 tokeny.** Szacunek to liczba znaków podzielona
    przez 4. Celem jest 2–4 tys. tokenów.
 
@@ -93,10 +92,10 @@ zgłoszeniu (GitHub).
   „zatwierdzony przez ekspertów”, jeśli autor nie potrafi tego wykazać.
 - **Przy dostosowaniu najpierw raport, potem zmiany.** Pokaż braki i poczekaj na zgodę. Nie zmieniaj
   sensu reguł autora i nie przepisuj cudzego skilla bez zgody jego właściciela.
-- **Publikuj tylko po wyraźnej zgodzie.** Utworzenie repozytorium, push i pull request widzą inni, więc
-  przed każdym z nich zapytaj. Prośba o przygotowanie zgłoszenia nie jest zgodą na jego wysłanie.
-- **Nie edytuj ręcznie `upstream/` ani `evals/` w katalogu.** Pierwszy folder zapisuje synchronizacja,
-  drugi harness evali.
+- **Publikuj tylko po wyraźnej zgodzie.** Utworzenie repozytorium i push widzą inni, więc przed każdym
+  z nich zapytaj. Formularz zgłoszenia wysyła autor, nigdy agent.
+- **Nie zapisuj wyników evali, których nie było.** Folder `evals/` może zawierać tylko przebiegi, które
+  się odbyły, także nieudane.
 
 ## Quick start
 
@@ -108,7 +107,7 @@ zgłoszeniu (GitHub).
 4. Przygotuj listę źródeł do potwierdzenia i sprawdź język:
    [zrodla-i-jezyk.md](references/zrodla-i-jezyk.md).
 5. Przejdź listę kontrolną ze standardu. Każdą odpowiedź „nie” pokaż autorowi jako brak.
-6. Jeśli autor chce zgłosić skill, przeprowadź zgłoszenie: [zgloszenie.md](references/zgloszenie.md).
+6. Jeśli autor chce zgłosić skill, przygotuj zgłoszenie: [zgloszenie.md](references/zgloszenie.md).
 
 ## Reference directory
 
@@ -118,15 +117,15 @@ zgłoszeniu (GitHub).
 | Istniejący skill | audyt, raport braków, dostosuj, popraw, cudzy skill | [dostosowanie.md](references/dostosowanie.md) |
 | Wymagania tematu | prawo, księgowość, podatki, zdrowie, gry, książki, hobby, kod | [dziedziny.md](references/dziedziny.md) |
 | Źródła i język | Sources, podstawa prawna, cytat, data, gramatyka, styl, terminy | [zrodla-i-jezyk.md](references/zrodla-i-jezyk.md) |
-| Zgłoszenie | repozytorium, licencja, meta.md, kategoria, skills:sync, bun run test, pull request, gh | [zgloszenie.md](references/zgloszenie.md) |
+| Zgłoszenie | repozytorium, licencja, konsola autora, formularz, kategoria, status, uwagi, gh | [zgloszenie.md](references/zgloszenie.md) |
 | Skąd są reguły | provenance, decyzje projektowe | [provenance.md](references/provenance.md) |
 
 ## Sources
 
 - [Standard skilli sowa.sh](https://sowa.sh/docs/standards), sprawdzono 2026-12-21: wymagania, lista
   kontrolna i wymagania według dziedziny.
-- [Jak dodać skill](https://sowa.sh/docs/add-a-skill), sprawdzono 2026-12-21: pola `meta.md` i kroki
-  zgłoszenia.
-- Kod katalogu w [sowa-sh/sowa-sh](https://github.com/sowa-sh/sowa-sh), sprawdzono 2026-12-21: nagłówki
-  czytane przez stronę, komunikaty testu, pliki kopiowane przez synchronizację i szablon `sowa init`.
+- [Jak dodać skill](https://sowa.sh/docs/add-a-skill), sprawdzono 2026-12-22: pola formularza
+  i kroki zgłoszenia.
+- Kod katalogu sowa.sh, którego repozytorium nie jest publiczne, sprawdzono 2026-12-22: nagłówki czytane
+  przez stronę, pola i komunikaty formularza, pliki kopiowane przez synchronizację i szablon `sowa init`.
 - Wybór autorów skilla: kolejność kroków, format raportu braków i treść pytań do autora.

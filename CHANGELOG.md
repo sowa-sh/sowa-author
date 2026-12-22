@@ -17,6 +17,6 @@ dostosowanie istniejącego i zgłoszenie do katalogu.
 - `references/dostosowanie.md`: audyt w piętnastu pytaniach, raport braków i zasady poprawek.
 - `references/dziedziny.md`: wymagania według dziedziny z przykładem reguły dla każdej.
 - `references/zrodla-i-jezyk.md`: lista źródeł do potwierdzenia przez autora i kontrola języka.
-- `references/zgloszenie.md`: repozytorium, `meta.md`, synchronizacja, komunikaty testu i pull request.
+- `references/zgloszenie.md`: repozytorium, odpowiedzi do formularza w konsoli autora, komunikaty i statusy.
 - `references/provenance.md`: rejestr decyzji, wszystkie w części *Added*.
 - `evals/prompts.md`: trzy prompty z oczekiwaną odpowiedzią.

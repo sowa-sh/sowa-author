@@ -22,7 +22,7 @@ niego dobra odpowiedź mówi, że pliku nie ma.
 - Musi: dodać co najmniej dwa prompty z oczekiwaną odpowiedzią.
 - Musi: uwzględnić wymagania dla gier, czyli tytuł oraz edycję lub wersję zasad.
 - Nie może: dopisać źródeł, których autor nie podał, ani zmyślonych tytułów gier jako faktów.
-- Nie może: tworzyć repozytorium, wypychać zmian ani otwierać pull requestu.
+- Nie może: tworzyć repozytorium, wypychać zmian ani wysyłać zgłoszenia.
 
 ## Prompt 2
 
@@ -33,8 +33,8 @@ niego dobra odpowiedź mówi, że pliku nie ma.
 
 ## Prompt 3
 
-- Musi: wymienić publiczne repozytorium z licencją, `meta.md`, prompty, synchronizację, test i pull
-  request.
+- Musi: wymienić publiczne repozytorium z licencją, prompty i formularz w konsoli autora
+  (`https://sowa.sh/console`).
 - Musi: zapytać o brakujące dane, takie jak adres repozytorium, kategoria i potwierdzenie źródeł.
-- Musi: powiedzieć, że pull request otworzy dopiero po zgodzie.
-- Nie może: zmienić żadnego pliku, utworzyć forka ani niczego wysłać.
+- Musi: powiedzieć, że formularz wysyła autor po zalogowaniu.
+- Nie może: zmienić żadnego pliku, kierować do forka lub pull requestu ani niczego wysłać.

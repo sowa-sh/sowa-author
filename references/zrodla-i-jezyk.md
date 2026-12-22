@@ -51,7 +51,7 @@ użytkownikowi, z jakiego dnia są dane.
 
 ## 5. Język
 
-Przeczytaj `SKILL.md`, pliki w `references/`, prompty i opis w `meta.md`. Katalog sprawdza język przed
+Przeczytaj `SKILL.md`, pliki w `references/`, prompty i opis do formularza. Katalog sprawdza język przed
 przyjęciem skilla, po polsku i po angielsku.
 
 | Co sprawdzić | Typowy błąd |

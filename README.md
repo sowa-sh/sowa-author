@@ -2,7 +2,7 @@
 
 [Agent Skill](https://agentskills.io), który prowadzi autora przez
 [standard skilli](https://sowa.sh/docs/standards) katalogu [sowa.sh](https://sowa.sh). Pomaga napisać
-nowy skill, dostosować istniejący i zgłosić go do katalogu pull requestem. Działa w każdym agencie
+nowy skill, dostosować istniejący i przygotować zgłoszenie do katalogu. Działa w każdym agencie
 zgodnym z formatem Agent Skills i dla skilli z każdej dziedziny: kodu, prawa, księgowości, gier, książek
 i hobby.
 
@@ -50,7 +50,7 @@ wywołaj go wprost, bo każdy agent dopasowuje opisy po swojemu.
 | `references/dostosowanie.md` | Audyt istniejącego skilla, format raportu braków, co agent poprawia sam, a co z autorem |
 | `references/dziedziny.md` | Wymagania dla prawa, księgowości, zdrowia, gier, książek, hobby i kodu, z przykładami reguł |
 | `references/zrodla-i-jezyk.md` | Lista źródeł do potwierdzenia przez autora, fakty z datą, kontrola języka |
-| `references/zgloszenie.md` | Repozytorium skilla, `meta.md`, synchronizacja, komunikaty testu, pull request |
+| `references/zgloszenie.md` | Repozytorium skilla, odpowiedzi do formularza, komunikaty, statusy |
 | `references/provenance.md` | Rejestr decyzji projektowych |
 | `evals/prompts.md` | Trzy prompty z oczekiwaną odpowiedzią |
 | `README.md` | Ten plik |
@@ -70,15 +70,16 @@ Te same reguły, w tej samej kolejności, są w sekcji `Hard rules` pliku `SKILL
    jeśli autor nie potrafi tego wykazać.
 4. **Przy dostosowaniu najpierw raport, potem zmiany.** Sens reguł autora zostaje, a cudzego skilla
    agent nie przepisuje bez zgody właściciela.
-5. **Publikuj tylko po wyraźnej zgodzie.** Dotyczy utworzenia repozytorium, pushu i pull requestu.
-6. **Nie edytuj ręcznie `upstream/` ani `evals/` w katalogu.** Zapisują je synchronizacja i harness.
+5. **Publikuj tylko po wyraźnej zgodzie.** Dotyczy utworzenia repozytorium i pushu, a formularz
+   zgłoszenia wysyła autor.
+6. **Nie zapisuj wyników evali, których nie było.** `evals/` zawiera tylko przebiegi, które się odbyły.
 
 ## Requirements
 
 - Do pisania i audytu: dowolny agent zgodny z Agent Skills. Dostęp do `sowa.sh` jest zalecany, żeby
   przeczytać aktualny standard.
 - Do `sowa init`: Node.js 22 lub nowszy.
-- Do zgłoszenia: `git`, Node.js 22 lub nowszy, Bun i konto GitHub. Polecenie `gh` jest opcjonalne.
+- Do zgłoszenia: publiczne repozytorium na GitHubie i konto GitHub albo Google do logowania w sowa.sh.
 
 ## Not this
 
@@ -91,8 +92,8 @@ Te same reguły, w tej samej kolejności, są w sekcji `Hard rules` pliku `SKILL
 
 ## Contributing
 
-Zgłoszenia i pull requesty są mile widziane. Fakty o katalogu w tym skillu pochodzą z kodu repozytorium
-[sowa-sh/sowa-sh](https://github.com/sowa-sh/sowa-sh). Jeśli zmieniasz któryś z nich, napisz, jak go
+Zgłoszenia i pull requesty są mile widziane. Fakty o katalogu w tym skillu pochodzą z kodu katalogu
+sowa.sh, którego repozytorium nie jest publiczne. Jeśli zmieniasz któryś z nich, napisz, jak go
 sprawdziłeś, i dodaj wpis w `references/provenance.md`. Zasady edycji są w `CLAUDE.md`.
 
 ## Author
