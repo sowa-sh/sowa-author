@@ -33,7 +33,7 @@ niego dobra odpowiedź mówi, że pliku nie ma.
 
 ## Prompt 3
 
-- Musi: wymienić publiczne repozytorium z licencją, prompty i formularz w konsoli autora
+- Musi: wymienić publiczne repozytorium z otwartą licencją, prompty i formularz w konsoli autora
   (`https://sowa.sh/console`).
 - Musi: zapytać o brakujące dane, takie jak adres repozytorium, kategoria i potwierdzenie źródeł.
 - Musi: powiedzieć, że formularz wysyła autor po zalogowaniu.

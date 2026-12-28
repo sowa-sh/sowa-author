@@ -109,8 +109,11 @@ dalej.
 
 ## 6. Pozostałe pliki
 
-Wymagana jest licencja, która pozwala kopiować pliki, na przykład MIT. Zalecane są `README.md`
-z wymaganiami i spisem plików oraz `CHANGELOG.md` w formacie Keep a Changelog. Zaproponuj je autorowi
-i utwórz, jeśli się zgodzi.
+Wymagana jest otwarta licencja: musi pozwalać kopiować i zmieniać pliki, także w celach komercyjnych.
+Wybiera ją autor, na przykład MIT, Apache 2.0 albo BSD, a dla samych tekstów także CC BY lub CC BY-SA.
+Licencja z zakazem użytku komercyjnego (NC) albo zmian (ND) nie spełnia wymogu.
+
+Zalecane są `README.md` z wymaganiami i spisem plików oraz `CHANGELOG.md` w formacie Keep a Changelog.
+Zaproponuj je autorowi i utwórz, jeśli się zgodzi.
 
 Potem przejdź do [zrodla-i-jezyk.md](zrodla-i-jezyk.md).

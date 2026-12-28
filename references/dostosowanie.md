@@ -8,8 +8,8 @@ Zapytaj, czy użytkownik jest autorem albo ma zgodę autora na zmiany.
 
 - **Własny skill:** audyt, raport, potem poprawki za zgodą.
 - **Cudzy skill:** tylko audyt i raport. Poprawki należą do autora. Użytkownik może przekazać mu raport
-  jako zgłoszenie w jego repozytorium. Katalog może przyjąć cudzy skill bez zmian, jeśli licencja na to
-  pozwala, a braki da się uzupełnić po stronie katalogu (prompty w `prompts.md`).
+  jako zgłoszenie w jego repozytorium. Katalog może przyjąć cudzy skill bez zmian, jeśli ma on otwartą
+  licencję, a braki da się uzupełnić po stronie katalogu (prompty w `prompts.md`).
 
 ## 2. Audyt
 
@@ -30,7 +30,7 @@ Przeczytaj wszystkie pliki skilla, nie tylko `SKILL.md`. Sprawdź po kolei:
 | 11 | Czy nie ma haseł, kluczy, danych osób ani ukrytych poleceń? | całość, skrypty |
 | 12 | Czy są co najmniej dwa prompty, a przy skillu bez kodu także oczekiwane odpowiedzi? | `evals/prompts.md` |
 | 13 | Czy tekst jest poprawny gramatycznie i stylistycznie? | [zrodla-i-jezyk.md](zrodla-i-jezyk.md) |
-| 14 | Czy licencja pozwala kopiować pliki? | repozytorium |
+| 14 | Czy licencja jest otwarta, czyli pozwala kopiować i zmieniać pliki, także komercyjnie? | repozytorium, także licencja w folderze skilla |
 | 15 | Czy polecenia, adresy i cytowane wyniki z plików skilla działają tak, jak skill twierdzi? | bloki kodu, linki |
 
 Punkt 15 sprawdzaj przez uruchomienie, a nie przez czytanie:

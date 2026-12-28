@@ -15,8 +15,9 @@ Każdy krok oznaczony **[zgoda]** widzą inni. Przed nim zapytaj użytkownika i 
 
 ## 2. Repozytorium skilla
 
-Katalog wymaga publicznego repozytorium na GitHubie z licencją, która pozwala kopiować pliki. Skill leży
-w katalogu głównym albo, gdy repozytorium ma ich kilka, we własnym folderze.
+Katalog wymaga publicznego repozytorium na GitHubie z otwartą licencją, która pozwala kopiować i zmieniać
+pliki, także w celach komercyjnych ([nowy-skill.md](nowy-skill.md), punkt 6). Skill leży w katalogu
+głównym albo, gdy repozytorium ma ich kilka, we własnym folderze.
 
 Jeśli skill nie jest jeszcze opublikowany **[zgoda]**:
 

@@ -123,7 +123,7 @@ Z siecią łączy się wyłącznie po standard (`sowa.sh`) i przy publikacji rep
 ## Sources
 
 - [Standard skilli sowa.sh](https://sowa.sh/docs/standards), sprawdzono 2026-12-21: wymagania, lista
-  kontrolna i wymagania według dziedziny.
+  kontrolna i wymagania według dziedziny; wymóg otwartej licencji sprawdzono 2026-12-28.
 - [Jak dodać skill](https://sowa.sh/docs/add-a-skill), sprawdzono 2026-12-22: pola formularza
   i kroki zgłoszenia.
 - Kod katalogu sowa.sh, którego repozytorium nie jest publiczne, sprawdzono 2026-12-22: nagłówki czytane
