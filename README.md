@@ -31,7 +31,7 @@ Ręcznie wystarczy sklonować repozytorium do folderu skilli agenta, na przykła
 git clone https://github.com/sowa-sh/sowa-author.git ~/.claude/skills/sowa-author
 ```
 
-Skill nie ma jeszcze wydanej wersji. Zmiany opisuje [CHANGELOG.md](CHANGELOG.md).
+Aktualna wersja to **0.1.0**. Zmiany opisuje [CHANGELOG.md](CHANGELOG.md).
 
 ## Activation
 
